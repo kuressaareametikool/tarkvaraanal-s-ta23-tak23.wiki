@@ -65,4 +65,5 @@ Kirjeldus:
 ![IMG_6740](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/144336453/ba67c840-c8ec-49b3-8c1b-7078992d979c)
 
 
+<img width="368" alt="Screenshot 2024-02-21 at 11 20 41" src="https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/246b877c-8eaf-4205-a390-3b3b4670fd8c">
 
