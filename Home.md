@@ -25,7 +25,7 @@ Süsteemi eesmärk on kortermajade haldamise lihtsustamine.
 
 ### Kasutuslood (Use Case)  
 UC1 Näitude sisestamine.
-Tegutsejad: üürnik, omanik, raamatupidaja.
+Tegutsejad: üürnik, omanik, raamatupidaja.  
 Kirjeldus: 
 * Kasutaja valib rolli (korteri nr valik).
 * Kasutaja valib näitude sisestamise tegevuse. 
@@ -44,7 +44,7 @@ Kirjeldus:
   
 UC2.1 Koristusgraafiku eelistused.  
 Tegutsejad:  Omanik / üürnik, maja haldaja.  
-Kirjeldus:  
+Kirjeldus:
 * Kasutaja valib eelistuste haldamise.
 * Kasutaja valib graafiku liigi.
 * Kasutaja sisestab piirangu perioodi.
@@ -52,7 +52,7 @@ Kirjeldus:
   
 UC2.2 Koristusgraafiku piirangud.  
 Tegutsejad:  
-Kirjeldus:  
+Kirjeldus:
 *
 
 ![IMG_20240221_101930_7](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/0a965a0b-cad1-4075-ab85-516056d1c088)
