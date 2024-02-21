@@ -57,6 +57,9 @@ Kirjeldus:
 
 ![IMG_20240221_101930_7](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/0a965a0b-cad1-4075-ab85-516056d1c088)
 
+![IMG_20240221_110357_1~2](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/6065894c-b45d-468d-80ae-95b8e2a5d791)
+
+
 <img width="858" alt="Screenshot 2024-02-21 at 11 08 57" src="https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/df93caab-178e-4283-9a2d-91866b8ddd17">
 
 
