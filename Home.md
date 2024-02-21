@@ -22,6 +22,9 @@ Süsteemi eesmärk on kortermajade haldamise lihtsustamine.
 * Teenuspakkujad,
 * Raamatupidaja.  
 
-### Kasutuslood (Use Case)
+### Kasutuslood (Use Case)  
+UC1 Näitude sisestamine.
+Tegutsejad: üürnik, omanik, raamatupidaja.
+Kirjeldus:
 
 ![IMG_20240221_092801_8](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/5a0f0447-fa34-4cf5-8580-bce919eb55cf)
