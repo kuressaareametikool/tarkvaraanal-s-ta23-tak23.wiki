@@ -55,6 +55,5 @@ Tegutsejad:
 Kirjeldus:  
 *
 
-![IMG_20240221_092801_8](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/8f528f17-3249-4ead-b94e-a5aaef97c8ce)
-
+![IMG_20240221_101930_7](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/0a965a0b-cad1-4075-ab85-516056d1c088)
 
