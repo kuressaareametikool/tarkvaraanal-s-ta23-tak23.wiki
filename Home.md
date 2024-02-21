@@ -32,9 +32,26 @@ Kirjeldus:
 * Valib näidukategooria.
 * Sisestab näidu.
 * Salvestab näidu.  
-UC2 Koristus.
-Tegutsejad: 
 
 
+![IMG_20240221_092801_8](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/5a0f0447-fa34-4cf5-8580-bce919eb55cf).  
+    
 
-![IMG_20240221_092801_8](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/5a0f0447-fa34-4cf5-8580-bce919eb55cf)
+UC2 Koristusgraafik.
+Tegutsejad:  
+Kirjeldus:  
+* 
+  
+UC2.1 Koristusgraafiku eelistused. 
+Tegutsejad:  Omanik / üürnik, maja haldaja
+Kirjeldus:  
+* Kasutaja valib eelistuste haldamise.
+* Kasutaja valib graafiku liigi.
+* Kasutaja sisestab piirangu perioodi.
+* Kasutaja salvestab eelistuse. 
+  
+UC2.2 Koristusgraafiku piirangud.  
+Tegutsejad:  
+Kirjeldus:  
+*
+
