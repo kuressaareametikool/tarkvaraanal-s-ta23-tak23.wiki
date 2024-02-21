@@ -23,3 +23,5 @@ Süsteemi eesmärk on kortermajade haldamise lihtsustamine.
 * Raamatupidaja.  
 
 ### Kasutuslood (Use Case)
+
+![IMG_20240221_092801_8](https://github.com/kuressaareametikool/tarkvaraanal-s-ta23-tak23/assets/116912937/5a0f0447-fa34-4cf5-8580-bce919eb55cf)
