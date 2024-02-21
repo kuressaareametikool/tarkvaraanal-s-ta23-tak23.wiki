@@ -43,7 +43,7 @@ Kirjeldus:
 * 
   
 UC2.1 Koristusgraafiku eelistused.  
-Tegutsejad:  Omanik / üürnik, maja haldaja. 
+Tegutsejad:  Omanik / üürnik, maja haldaja.  
 Kirjeldus:  
 * Kasutaja valib eelistuste haldamise.
 * Kasutaja valib graafiku liigi.
